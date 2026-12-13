@@ -1,0 +1,4 @@
+__pycache__/
+*.bin
+core2_backup*/
+backup_session*/

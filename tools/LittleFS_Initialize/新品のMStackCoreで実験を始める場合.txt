@@ -1,0 +1,46 @@
+新品のM5Stack Core2で実験を始める場合は、最初にLittleFS（フラッシュメモリ内のファイルシステム）を初期化しておくとよいです。
+
+ただし、LittleFSの初期化は原則として最初の1回だけです。初期化すると保存済みの学習モデルや実験データが消去されるため、学習開始後は初期化しないようにします。
+
+1. LittleFS初期化用プログラム
+Arduino IDEで新しいスケッチを作成し、このフォルダのプログラムを書き込みます。
+
+2. Arduino IDEの設定
+設定項目	設定内容
+Board	M5Stack-Core2
+Partition Scheme	実験用プログラムと同じ設定
+PSRAM	Enabled（設定項目がある場合）
+Erase All Flash Before Sketch Upload	Disabled
+シリアルモニタ	115200bps
+
+特に、Partition Schemeは初期化用プログラムと、その後のすべての実験用プログラムで統一する必要があります。
+
+3. 実行方法
+1. Core2の電源を切り、モータを取り外します。
+2. Core2をUSBケーブルでパソコンに接続します。
+3. 初期化用プログラムを書き込みます。
+4. シリアルモニタを開き、必要に応じてCore2を再起動します。
+5. 以下のような表示を確認します。
+LittleFS initialization
+LittleFS ready.
+Total : 3538944 bytes
+Used  : 8192 bytes
+Free  : 3530752 bytes
+Completed.
+
+
+容量の数値は表示例です。パーティションの設定などによって異なります。
+
+正常に終了したら、オンライン模倣学習用のVer.2.1aを書き込み、実験を開始します。
+
+4. 初期化後の注意事項
+通常の実験用プログラムでは、以下の命令を使用するのが安全です。
+LittleFS.begin(false);
+
+
+命令	動作
+LittleFS.begin(true)	マウント失敗時にフォーマットを試みる
+LittleFS.begin(false)	マウント失敗時にもフォーマットしない
+LittleFS.format()	ファイルシステムを明示的にフォーマットする
+
+学習済みモデルを誤って消去しないため、通常の実験では自動フォーマットを避けます。
