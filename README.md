@@ -44,7 +44,7 @@
 
 倒立時間はスケッチ冒頭の `BALANCE_SEC`（初期値60）で変更できます。
 
-https://github.com/repositoryfiles/M5Core2-PhysicalAI/issues/1
+<img width="320" height="180" alt="PXL_20261213_042205171_compressed_edited" src="https://github.com/user-attachments/assets/e031c50c-e480-4f57-a5ad-24743412854d" />
 
 ## 注意事項
 
