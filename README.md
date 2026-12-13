@@ -4,13 +4,15 @@
 
 ## 使用機器・環境
 
-- M5Stack Core2（ESP32、PSRAM搭載）、M5GO Bottom2
-- Roller485 Lite ×2（I2Cアドレス 0x64、0x65、電流制御モード3）
-- 車輪、車体、適合する電源、起立用ジグ
-- Arduino IDE 2.3.10（実験時）、M5Unified、ESP32対応ボードパッケージ
+- M5Stack Core2（ESP32、PSRAM搭載、8,000円程度）
+- M5GO Bottom2（LEGO取り付けのための拡張ベース、バッテリ内蔵、2,000円程度）
+- Roller485 Lite ×2（I2Cアドレス 0x64、0x65、電流制御モード3、2個で13,000円程度）
+- LEGO部品（車体、車輪など）
+- Arduino IDE 2.3.10（実験時）、M5Unified ver.0.2.20、ESP32対応ボードパッケージ M5Core2
 - シリアル 115200 baud、SDA 32 / SCL 33、100 kHz
+- 車体寸法 長さ70×幅175×高さ86mm、車輪の直径50mm
 
-ボードパッケージ・ライブラリの厳密なバージョン、購入価格、車体寸法は未記録のため、公開前に追記してください。
+<img width="472" height="354" alt="倒立振子" src="https://github.com/user-attachments/assets/2f246d2c-3a20-42fe-805e-c5f5683d0976" />
 
 ## 実験の順序
 
